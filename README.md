@@ -1,40 +1,38 @@
-# 👋Welcome here. It's Molirain！
+# Molirain
 
-🎓 热爱技术，专注于嵌入式系统、物联网和全栈开发。不断探索软硬件结合的项目，致力于打造有趣又实用的开源作品。
-- 时间之珍贵，在于其必然流逝，能与你走一程，是人间绝无仅有的幸事。
+> 时间之珍贵，在于其必然流逝，能与你走一程，是人间绝无仅有的幸事。
 
----
+电子信息工程在读，专注于现代 C++ 嵌入式系统、硬件控制与自托管网络基础设施。
 
-## 🔧 技术栈
-
-- **主控平台**：ESP32、STM32、Arduino
-- **软件开发**：C/C++、Python、JavaScript
-- **硬件设计**：原理图 & PCB 制作（AD / jlcEDA）
-- **Web 技术**：HTML/CSS、Node.js
-- **工具与平台**：Git、FreeRTOS、VSCode、PlatformIO、Linux、Docker
+偏好零堆分配架构、干净的底层抽象，偶尔为了解决自己的日常痛点顺手写点跨平台小工具。
 
 ---
 
-## 📌 项目精选
+### Selected Work
 
-- 🚗 **ESP32 蓝牙遥控小车**：通过 Xbox 手柄控制的小车，支持线性油门和精准转向。（筹备中）
-- 🧭 **姿态识别飞控系统**：基于 ESP32 + ICM-20602/MPU6050 + LoRa + NEO-M8N 的四轴飞控项目。(难产中)
-- 🧩 **LED 点阵屏动画系统**：支持文本滚动、图案显示和动态特效，适用于 Arduino/ESP32。
-- 💻 **微信小程序**：图书管理系统，支持个人上传、收藏、txt文件。
-
-查看我的所有项目 👉 [我的GitHub仓库](https://github.com/Molirain-jy)
-
----
-
-## 📨 联系我
-
-- 📬 Email: camellia@molirain.com
-- 🌐 Blog / 主页：[不说爱不爱](https://blog.molirain.com) 
-- 📌 坐标：中国大陆
+| 项目                       | 领域                  | 说明                                                         |
+| :------------------------- | :-------------------- | :----------------------------------------------------------- |
+| **moli_sdk**               | Embedded / C++23      | 面向 STM32 等与 FreeRTOS 的零分配嵌入式抽象层与驱动框架，利用 CRTP / Concepts 实现静态多态，集成 CAN 电机、IMU 遥测与任务状态机。 |
+| **MoliSync**               | Cross-Platform / mTLS | 面向 Windows 与 Android 的文件与剪贴板同步方案，支持局域网 P2P 与服务端中继，采用严格双向 TLS 认证。 |
+| **BUCT-Evaluation-Helper** | Web/JS                | 北京化工大学（BUCT）教评系统一键全自动挂机减负脚本，解放双手 |
+| **Robotics & Control**     | Hardware / Control    | 4 层 PCB 设计、BLDC FOC 与步进电机驱动，以及基于 STM32H7 + K230 视觉协同的运动控制与旋转倒立摆系统。 |
 
 ---
 
-感谢访问我的主页！如果觉得我的项目有趣，欢迎点个 ⭐️，也欢迎互相交流 😄
+### Stack & Environment
+
+- **Firmware & Control** — `C++20/23` `STM32` `MSPM0` `FreeRTOS` `PlatformIO` `QuickPID` `CanMV K230`
+- **Hardware** — `6-Layer PCB` `BLDC FOC` `CAN` `SPI / UART` `KiCad / JLCEDA`
+- **Infra & Networking** — `Debian` `Proxmox VE` `OpenWrt` `Docker` `WireGuard` `mTLS` `nftables`
+- **Tools & Typesetting** — `VS Code` `Git` `Typst` `XeLaTeX`
+
+---
+
+### Links
+
+[Blog · 不说爱不爱](https://blog.molirain.com) &nbsp;/&nbsp; [GitHub](https://github.com/Molirain) &nbsp;/&nbsp; [camellia@molirain.com](mailto:camellia@molirain.com)
+
+---
 
 > _“代码，是我们与世界对话的另一种方式。”_<br>
 > _或许有朝一日，我们还能重逢，你也还能记得我。要是再也见不到，不用记得我的好，记得我就好。你永远在我的回忆里，代表诗歌的上半阕。_<br>
